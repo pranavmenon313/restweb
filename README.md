@@ -557,7 +557,10 @@ body {
 ```
 
 ## OUTPUT:
-
+<img width="1833" height="907" alt="Screenshot 2026-12-01 221656" src="https://github.com/user-attachments/assets/b80cac8f-d9ab-4f89-833e-1b056491f9da" />
+<img width="1842" height="891" alt="Screenshot 2026-12-01 221727" src="https://github.com/user-attachments/assets/86db2dfd-462f-4f16-b41d-ffde3ad494bb" />
+<img width="1900" height="897" alt="Screenshot 2026-12-01 221818" src="https://github.com/user-attachments/assets/e9501965-7ba0-4390-99bc-b649de576090" />
+<img width="1860" height="867" alt="Screenshot 2026-12-01 221838" src="https://github.com/user-attachments/assets/3cec6d9c-8161-4138-9774-bec881dc72c6" />
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
